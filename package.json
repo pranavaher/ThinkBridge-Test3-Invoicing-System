@@ -5,6 +5,7 @@
   "description": "Console invoicer for customer usage entries.",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js usage-data.json"
+    "start": "node src/index.js usage-data.json",
+    "test": "node --test"
   }
 }
